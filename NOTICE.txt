@@ -26,3 +26,41 @@ Whisper export script copyright 2023 Xiaomi Corp. (author Fangjun Kuang),
 based on work by TadaoYamaoka. No conversion code or runtime is included.
 
 Names identify upstream projects only. No affiliation or endorsement is implied.
+
+Slovenian models | Slovenska modela
+ARTUR 1.0 / CLARIN.SI, Slovenian language resource repository, 2023
+ASR database ARTUR 1.0, Verdonik et al. Full credit lists and original records:
+Audio / Zvok https://hdl.handle.net/11356/1776
+Transcripts / Prepisi https://hdl.handle.net/11356/1772
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal text / Celotno besedilo: LICENSE-CC-BY-SA-4.0.txt
+
+Small SL | samolego, Whisper Small Slovenian
+https://huggingface.co/samolego/whisper-small-slovenian/tree/4f7ea599bf463826ed812289d0132e3385ce9260
+Upstream fine-tuning on ARTUR 1.0 (Artur-B-brani and Artur-B-Studio).
+Changes to small-sl-encoder.int8.onnx and small-sl-decoder.int8.onnx:
+mapped checkpoint weights, exported split ONNX graphs and applied INT8 quantization.
+small-sl-tokens.txt is a text export of the Whisper multilingual vocabulary.
+
+Tiny SL | blko, Whisper Tiny SL ARTUR Full FT
+https://huggingface.co/blko/whisper-tiny-sl-artur-full-ft/tree/d05e92a1bcee9edf695b7c30d7242532c6cb8fe3
+Upstream fine-tuning on ARTUR 1.0. Dataset preparation credited to blko.
+https://huggingface.co/datasets/blko/artur1_0
+Changes to tiny-sl-encoder.int8.onnx and tiny-sl-decoder.int8.onnx:
+mapped checkpoint weights, exported split ONNX graphs and applied INT8 quantization.
+tiny-sl-tokens.txt is a text export of the Whisper multilingual vocabulary.
+
+Both upstream Slovenian checkpoints identify Apache-2.0. OpenAI Whisper
+and its vocabulary retain the MIT notice. Nevoris Technologies distributes
+its contributions to the two Slovenian adaptations under CC BY-SA 4.0.
+These terms apply to their respective layers. Original licenses, credits
+and disclaimers remain in force. No further restrictions apply to exercise
+of the CC rights. No original recordings or transcripts are distributed.
+
+Oba izvorna slovenska modela navajata Apache 2.0. Za Whisper in slovar
+ohranjamo pripis MIT. Nevoris Technologies je uteži preslikal v ločena
+kodirnika in dekodirnika ONNX ter izvedel kvantizacijo INT8. Svoje prispevke
+k slovenskima predelavama daje na voljo pod CC BY-SA 4.0. Ohranite izvirne
+licence in avtorska obvestila ter navedite nadaljnje spremembe. Posnetki in
+prepisi zbirke ARTUR niso vključeni. Brez jamstva in brez uradne podpore virov.
