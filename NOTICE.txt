@@ -1,0 +1,28 @@
+DualMind AI speech models | whisper-v1.0.0
+Distributed by Nevoris Technologies
+
+Whisper weights and multilingual vocabulary
+Copyright (c) 2022 OpenAI. MIT license. See LICENSE-Whisper.txt.
+https://github.com/openai/whisper
+
+Small | Phone
+Source https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2
+Archive SHA-256 486a46afbb7ba798507190ffe02fea2dd726049af212e774537efac6afb210a6
+The Small encoder, decoder and token table are redistributed as extracted
+from the k2-fsa INT8 export, with no change to file contents.
+
+Tiny | Wear OS
+Source https://huggingface.co/openai/whisper-tiny/tree/169d4a4341b33bc18d8881c4b69c2e104e1cc0af
+The checkpoint is identified as Apache-2.0. See LICENSE-Apache-2.0.txt.
+Changes by Nevoris Technologies to tiny-encoder.int8.onnx and
+tiny-decoder.int8.onnx relative to the source checkpoint include weight
+mapping, split ONNX export and INT8 quantization. No additional training.
+tiny-tokens.txt is a text export of the OpenAI multilingual token table.
+Token ranks and token values are unchanged. Line endings may differ.
+
+Conversion tooling credit
+https://github.com/k2-fsa/sherpa-onnx (Apache-2.0)
+Whisper export script copyright 2023 Xiaomi Corp. (author Fangjun Kuang),
+based on work by TadaoYamaoka. No conversion code or runtime is included.
+
+Names identify upstream projects only. No affiliation or endorsement is implied.
